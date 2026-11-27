@@ -1,0 +1,13 @@
+# Compiled output (recompile from src/main/java)
+build/
+*.class
+
+# Duplicate legacy nested folder
+src/main/main/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+.metadata/
